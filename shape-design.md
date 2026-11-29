@@ -1,8 +1,8 @@
-﻿# ASEH: Autonomous Software Engineering Harness
+﻿# SHAPE: Software Harness for Autonomous Project Engineering
 
 ## Purpose
 
-ASEH is a general harness for autonomous software engineering in large existing
+SHAPE is a general harness for autonomous software engineering in large existing
 codebases. Its long-term goal is to let agents carry complex work that would
 normally take weeks or months, while preserving reliability through
 decomposition, evidence, durable state, and recovery rather than assuming one
@@ -19,14 +19,14 @@ specific language, build system, or agent runtime.
 
 ### Goal-driven, not workflow-driven
 
-The human supplies an outcome and any known constraints. ASEH investigates the
+The human supplies an outcome and any known constraints. SHAPE investigates the
 codebase, finds missing requirements, explores solutions, builds a changing
 plan, implements, integrates, verifies, and replans until the agreed outcomes
 have sufficient evidence.
 
 Do not require a complete upfront design or fixed sequence of steps. Keep the
 user's intended outcome distinct from an early proposed implementation. See
-[`requirement-refinement.harness.md`](requirement-refinement.harness.md) for the
+[`requirement-refinement.shape.md`](requirement-refinement.shape.md) for the
 living requirements process.
 
 ### Router + Skill + Agent
@@ -46,7 +46,7 @@ living requirements process.
 
 ### Runtime-topology-neutral multi-agent orchestration
 
-ASEH orchestrates **agent invocations**, not a particular agent-runtime
+SHAPE orchestrates **agent invocations**, not a particular agent-runtime
 deployment. The same task graph and work contracts must operate when one runtime
 executes one assignment at a time, when a runtime is reused across assignments,
 or when several runtimes execute independent assignments concurrently. Runtime
@@ -89,7 +89,7 @@ its work from a sibling's notes. Agents update only their own assignment
 records; the coordinator owns task-wide summaries and integration state. This
 write-ownership rule keeps progress independently readable and reduces
 version-control conflicts during parallel work. See
-[`task-workspace.harness.md`](task-workspace.harness.md) for the file contract.
+[`task-workspace.shape.md`](task-workspace.shape.md) for the file contract.
 
 ### Hierarchical decomposition and bounded context
 
@@ -202,7 +202,7 @@ inside every child invocation.
 
 ### Logical modules and responsibility contracts
 
-ASEH has distinct logical responsibilities. They may be implemented as
+SHAPE has distinct logical responsibilities. They may be implemented as
 services, agent roles, or a mixture; a logical module does not imply a separate
 runtime. The interfaces between responsibilities are durable inputs and
 outputs, so sequential and parallel executors can use the same architecture.
@@ -238,18 +238,18 @@ entire architecture document.
 
 | Logical module | Responsibility | Produces |
 |---|---|---|
-| Requirements analyst | Separates outcomes from proposed means; tracks constraints, assumptions, unknowns, and conflicts; prepares high-impact decisions for the human. | Versioned requirement record and acceptance criteria. | [Playbook](roles/requirements-analyst.harness.md) |
-| Code analysis | Answers scoped questions about symbols, dependencies, APIs, build/test paths, platform capabilities, and existing patterns; publishes reusable findings with evidence. | Searchable findings with source references and confidence. | [Playbook](roles/codebase-analyst.harness.md) |
-| Code knowledge base / retrieval | Primarily maintained by agents and editable by humans; separates curated knowledge from derived indexes; searches by symbol, module, dependency, concept, test, build target, and platform; checks source freshness. | Reviewable knowledge updates and small evidence packets with provenance, freshness, and links to authoritative source. | [Playbook](roles/knowledge-curator.harness.md) |
-| Task decomposer / architecture planner | Turns outcomes and discoveries into bounded graph nodes, module boundaries, versioned contracts, dependencies, and completion evidence. | Task graph revisions and assignment definitions. | [Playbook](roles/architect-decomposer.harness.md) |
-| Scheduler / router | Selects ready work, suitable role/skills/tools/runtime, execution order or parallelism, ownership, and retry/recovery policy. | Claimed assignments and scheduling events. | [Playbook](roles/coordinator-router.harness.md) |
-| Context builder | Packages the minimum sufficient context for one bounded assignment and reserves room for tool output and handoff. | Invocation context packet with provenance links. | [Playbook](roles/context-assembler.harness.md) |
-| Implementer | Changes owned code in normal source locations; updates local tests and returns a reproducible handoff. | Reviewable code diff and local verification results. | [Playbook](roles/implementer.harness.md) |
-| Test / verifier | Derives or runs checks against assignment criteria, records environment and results, and distinguishes unavailable checks from passes. | Reproducible validation evidence and failure nodes. | [Playbook](roles/test-verifier.harness.md) |
-| Reviewer | Independently inspects requirements, contracts, diffs, and evidence for correctness, omissions, regressions, and interface mismatches. | Findings linked to exact evidence and required follow-up nodes. | [Playbook](roles/reviewer.harness.md) |
-| Integrator / acceptance assessor | Combines module outputs, resolves cross-module issues, checks global acceptance, and recommends completion or replanning. | Integration evidence and task-level status decision. | [Playbook](roles/integrator.harness.md) |
-| Skill lifecycle manager | Finds capability gaps and evaluates, promotes, improves, deprecates, or deletes skills under the stable control-plane policy. | Versioned skill proposals and evaluation records. | [Playbook](roles/skill-curator.harness.md) |
-| Exploration researcher | Reduces uncertainty through bounded investigation and experiments; records hypotheses, evidence, and recommended next actions. | Reusable findings, decisions, and exploration graph updates. | [Playbook](roles/exploration-researcher.harness.md) |
+| Requirements analyst | Separates outcomes from proposed means; tracks constraints, assumptions, unknowns, and conflicts; prepares high-impact decisions for the human. | Versioned requirement record and acceptance criteria. | [Playbook](roles/requirements-analyst.shape.md) |
+| Code analysis | Answers scoped questions about symbols, dependencies, APIs, build/test paths, platform capabilities, and existing patterns; publishes reusable findings with evidence. | Searchable findings with source references and confidence. | [Playbook](roles/codebase-analyst.shape.md) |
+| Code knowledge base / retrieval | Primarily maintained by agents and editable by humans; separates curated knowledge from derived indexes; searches by symbol, module, dependency, concept, test, build target, and platform; checks source freshness. | Reviewable knowledge updates and small evidence packets with provenance, freshness, and links to authoritative source. | [Playbook](roles/knowledge-curator.shape.md) |
+| Task decomposer / architecture planner | Turns outcomes and discoveries into bounded graph nodes, module boundaries, versioned contracts, dependencies, and completion evidence. | Task graph revisions and assignment definitions. | [Playbook](roles/architect-decomposer.shape.md) |
+| Scheduler / router | Selects ready work, suitable role/skills/tools/runtime, execution order or parallelism, ownership, and retry/recovery policy. | Claimed assignments and scheduling events. | [Playbook](roles/coordinator-router.shape.md) |
+| Context builder | Packages the minimum sufficient context for one bounded assignment and reserves room for tool output and handoff. | Invocation context packet with provenance links. | [Playbook](roles/context-assembler.shape.md) |
+| Implementer | Changes owned code in normal source locations; updates local tests and returns a reproducible handoff. | Reviewable code diff and local verification results. | [Playbook](roles/implementer.shape.md) |
+| Test / verifier | Derives or runs checks against assignment criteria, records environment and results, and distinguishes unavailable checks from passes. | Reproducible validation evidence and failure nodes. | [Playbook](roles/test-verifier.shape.md) |
+| Reviewer | Independently inspects requirements, contracts, diffs, and evidence for correctness, omissions, regressions, and interface mismatches. | Findings linked to exact evidence and required follow-up nodes. | [Playbook](roles/reviewer.shape.md) |
+| Integrator / acceptance assessor | Combines module outputs, resolves cross-module issues, checks global acceptance, and recommends completion or replanning. | Integration evidence and task-level status decision. | [Playbook](roles/integrator.shape.md) |
+| Skill lifecycle manager | Finds capability gaps and evaluates, promotes, improves, deprecates, or deletes skills under the stable control-plane policy. | Versioned skill proposals and evaluation records. | [Playbook](roles/skill-curator.shape.md) |
+| Exploration researcher | Reduces uncertainty through bounded investigation and experiments; records hypotheses, evidence, and recommended next actions. | Reusable findings, decisions, and exploration graph updates. | [Playbook](roles/exploration-researcher.shape.md) |
 
 The scheduler may assign a different invocation to review or verify a change.
 When only one runtime is available, it can still preserve independent review
@@ -267,10 +267,10 @@ example, a module dependency map belongs in knowledge, while the procedure for
 adding a backend belongs in a skill. Skills should link to the knowledge entries
 they need, and knowledge may link to relevant skills. Load the selected skill
 and retrieve only the linked knowledge needed for the current assignment. See
-[`knowledge-skill-boundary.harness.md`](knowledge-skill-boundary.harness.md)
+[`knowledge-skill-boundary.shape.md`](knowledge-skill-boundary.shape.md)
 for curation and classification rules.
 
-ASEH maintains a codebase knowledge base that agents can query on demand. It
+SHAPE maintains a codebase knowledge base that agents can query on demand. It
 must help an agent answer questions such as "where is this public contract
 implemented?", "which modules depend on this interface?", "which tests cover
 this behavior?", "how is this backend selected?", and "what is known about
@@ -282,11 +282,11 @@ For initialization and structural code analysis, the host integration requires
 CodeGraph. Its project graph is a derived index used to navigate symbols,
 relationships, and impact; it does not replace curated knowledge, skills, or
 the current source of truth. See
-[`initialization.harness.md`](initialization.harness.md) for the required
+[`initialization.shape.md`](initialization.shape.md) for the required
 presence check, initialization, health check, and missing-tool behavior.
 
 The host integration configures a knowledge root and provides its initial
-catalog. [`initialization.harness.md`](initialization.harness.md) defines how to
+catalog. [`initialization.shape.md`](initialization.shape.md) defines how to
 create it.
 
 Keep three kinds of knowledge distinct:
@@ -297,7 +297,7 @@ Keep three kinds of knowledge distinct:
 2. **Curated project knowledge:** Version-controlled architecture maps,
    vocabulary, constraints, and non-obvious relationships in the configured
    `${KNOWLEDGE_ROOT}/`
-   or beside the relevant code as `*.harness.md` / `*.harness.json` files.
+   or beside the relevant code as `*.shape.md` / `*.shape.json` files.
    Agents are the primary maintainers, and humans may add, edit, move, or delete
    entries. Markdown carries explanations; schema-validated JSON carries
    structured facts. Knowledge changes are ordinary, reviewable Git changes,
@@ -477,7 +477,7 @@ write conflicts; the coordinator keeps task-wide status in `TASK.md`. Do not
 copy the whole task charter into each
 assignment. This is a suggested organization, not a requirement to create
 empty files. See
-[`task-workspace.harness.md`](task-workspace.harness.md) for the file contract.
+[`task-workspace.shape.md`](task-workspace.shape.md) for the file contract.
 Define and validate machine-readable files with schemas under
 `${HARNESS_ROOT}/`. A parent task workspace owns its whole task graph. Keep child
 scopes and agent assignments there unless a child becomes independently
@@ -490,7 +490,7 @@ and record links to the code commits. The host integration supplies the concrete
 
 ## Self-managing skill library
 
-Skills are an evolving capability library. During a task, ASEH may:
+Skills are an evolving capability library. During a task, SHAPE may:
 
 1. Find and assess existing skills before creating another.
 2. Record a capability gap, repeated successful method, or recurring failure.
@@ -511,7 +511,7 @@ candidate improves or replaces skill-management guidance.
 
 ## Human control with low interruption
 
-ASEH should make progress with little repeated instruction. It can choose
+SHAPE should make progress with little repeated instruction. It can choose
 reversible, low-impact defaults autonomously, label them provisional, and
 continue independent work while a decision is pending. It asks the human
 controller when evidence cannot resolve a decision that materially changes

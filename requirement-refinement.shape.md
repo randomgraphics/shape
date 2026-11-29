@@ -1,7 +1,7 @@
 # Progressive Requirement Refinement
 
 This is the requirements process within the broader
-[`ASEH architecture`](ASEH_DESIGN.harness.md).
+[`SHAPE architecture`](shape-design.md).
 
 ## Purpose
 

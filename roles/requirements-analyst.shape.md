@@ -11,7 +11,7 @@ implementation command that must be followed literally.
 
 Read this playbook, the assigned task charter and current requirement revision,
 and only the linked user decisions or repository evidence. Use
-[`../requirement-refinement.harness.md`](../requirement-refinement.harness.md)
+[`../requirement-refinement.shape.md`](../requirement-refinement.shape.md)
 when the assignment explicitly covers discovery or requirement negotiation.
 
 ## Workflow

@@ -1,26 +1,26 @@
-# Autonomous Software Engineering Harness
+# SHAPE: Software Harness for Autonomous Project Engineering
 
-This directory contains the codebase-agnostic ASEH framework: orchestration
+This directory contains the codebase-agnostic SHAPE framework: orchestration
 concepts, task contracts, lifecycle rules, and initialization procedures. It
 must not contain project-specific coding rules, module maps, or task state.
 
 ## Framework documents
 
-- [`ASEH_DESIGN.harness.md`](ASEH_DESIGN.harness.md) — runtime-topology-neutral
+- [`shape-design.md`](shape-design.md) — runtime-topology-neutral
   coordination, bounded assignments, context management, dynamic task graphs,
   evidence-based completion, and skill lifecycle.
-- [`initialization.harness.md`](initialization.harness.md) — the bootstrap
+- [`initialization.shape.md`](initialization.shape.md) — the bootstrap
   process for checking and initializing required CodeGraph tooling, analyzing
   a host codebase, and producing its first knowledge base and reusable skills.
-- [`requirement-refinement.harness.md`](requirement-refinement.harness.md) —
+- [`requirement-refinement.shape.md`](requirement-refinement.shape.md) —
   how to explore incomplete goals and evolve requirements with the human.
 - [`roles/README.md`](roles/README.md) — role routing index. Dispatch an agent
   with the single role playbook that matches its assignment; the playbook
   contains its responsibility, bounded workflow, and handoff contract.
-- [`task-workspace.harness.md`](task-workspace.harness.md) — shared task charter
+- [`task-workspace.shape.md`](task-workspace.shape.md) — shared task charter
   and per-assignment file boundaries for keeping each invocation's context
   focused.
-- [`knowledge-skill-boundary.harness.md`](knowledge-skill-boundary.harness.md)
+- [`knowledge-skill-boundary.shape.md`](knowledge-skill-boundary.shape.md)
   — the distinction between codebase facts (knowledge) and reusable methods
   (skills), including how to link them.
 
@@ -47,7 +47,7 @@ and each subagent's bounded context, instructions, status, and progress in its
 own Markdown file under `assignments/`. Each worker resumes from `TASK.md` plus
 its own assignment file, without depending on sibling working notes. Each
 subagent updates only its own progress file to reduce write conflicts. See
-[`task-workspace.harness.md`](task-workspace.harness.md) for the full contract.
+[`task-workspace.shape.md`](task-workspace.shape.md) for the full contract.
 At minimum, `TASK.md` should contain:
 
 - the desired outcome and current requirement revision;

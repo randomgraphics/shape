@@ -10,7 +10,7 @@ codebase, primarily from verified findings produced during analysis and tasks.
 Read this playbook, the knowledge update assignment, relevant existing catalog
 entries, source evidence, and the host's knowledge-root rules. Do not load
 unrelated task history. Use
-[`../knowledge-skill-boundary.harness.md`](../knowledge-skill-boundary.harness.md)
+[`../knowledge-skill-boundary.shape.md`](../knowledge-skill-boundary.shape.md)
 when deciding whether material belongs in knowledge or a skill.
 
 ## Workflow

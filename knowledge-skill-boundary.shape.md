@@ -2,7 +2,7 @@
 
 ## Keep the content types separate
 
-ASEH maintains codebase knowledge and reusable skills as separate, linked
+SHAPE maintains codebase knowledge and reusable skills as separate, linked
 resources. They serve different questions and should have different lifecycle
 checks:
 

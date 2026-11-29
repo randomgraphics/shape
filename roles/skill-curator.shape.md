@@ -11,7 +11,7 @@ Read this playbook, the skill lifecycle assignment, the relevant skill(s),
 evidence of repeated success/failure or a capability gap, and host policies for
 the shared skill root. For a concrete skill, read its full folder and
 supporting resources only as needed. Use
-[`../knowledge-skill-boundary.harness.md`](../knowledge-skill-boundary.harness.md)
+[`../knowledge-skill-boundary.shape.md`](../knowledge-skill-boundary.shape.md)
 to keep repository facts in knowledge and link them from procedures.
 
 ## Workflow

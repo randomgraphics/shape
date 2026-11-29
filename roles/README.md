@@ -1,9 +1,9 @@
-# ASEH Agent Role Playbooks
+# SHAPE Agent Role Playbooks
 
 These playbooks let the scheduler give each invocation only the operating
 instructions needed for its assignment. Each playbook is self-contained: the
 agent reads its assigned role file, its assignment packet, and only the linked
-evidence needed to do the work. It does not need to load `ASEH_DESIGN.harness.md`
+evidence needed to do the work. It does not need to load `shape-design.md`
 or unrelated role playbooks.
 
 The role is a temporary responsibility, not a persistent identity or runtime.
@@ -15,18 +15,18 @@ workflow, output, and acceptance contracts.
 
 | Assignment need | Role playbook |
 |---|---|
-| Clarify outcomes, assumptions, conflicts, and acceptance | [Requirements analyst](requirements-analyst.harness.md) |
-| Inspect source, APIs, dependencies, builds, tests, or platform support | [Codebase analyst](codebase-analyst.harness.md) |
-| Explore uncertainty, compare options, or run a bounded experiment | [Exploration researcher](exploration-researcher.harness.md) |
-| Create architecture boundaries, contracts, dependencies, and bounded work | [Architect and decomposer](architect-decomposer.harness.md) |
-| Select ready work, role, skill, runtime, and recovery action | [Coordinator and router](coordinator-router.harness.md) |
-| Assemble a minimal, traceable context for one invocation | [Context assembler](context-assembler.harness.md) |
-| Implement a defined slice within owned files and contracts | [Implementer](implementer.harness.md) |
-| Design or run checks and report reproducible evidence | [Test and verification agent](test-verifier.harness.md) |
-| Independently inspect a change for defects and omissions | [Reviewer](reviewer.harness.md) |
-| Combine accepted slices and assess task-wide acceptance | [Integrator](integrator.harness.md) |
-| Curate shared codebase knowledge and retrieval metadata | [Knowledge curator](knowledge-curator.harness.md) |
-| Evaluate, create, revise, deprecate, or retire reusable skills | [Skill curator](skill-curator.harness.md) |
+| Clarify outcomes, assumptions, conflicts, and acceptance | [Requirements analyst](requirements-analyst.shape.md) |
+| Inspect source, APIs, dependencies, builds, tests, or platform support | [Codebase analyst](codebase-analyst.shape.md) |
+| Explore uncertainty, compare options, or run a bounded experiment | [Exploration researcher](exploration-researcher.shape.md) |
+| Create architecture boundaries, contracts, dependencies, and bounded work | [Architect and decomposer](architect-decomposer.shape.md) |
+| Select ready work, role, skill, runtime, and recovery action | [Coordinator and router](coordinator-router.shape.md) |
+| Assemble a minimal, traceable context for one invocation | [Context assembler](context-assembler.shape.md) |
+| Implement a defined slice within owned files and contracts | [Implementer](implementer.shape.md) |
+| Design or run checks and report reproducible evidence | [Test and verification agent](test-verifier.shape.md) |
+| Independently inspect a change for defects and omissions | [Reviewer](reviewer.shape.md) |
+| Combine accepted slices and assess task-wide acceptance | [Integrator](integrator.shape.md) |
+| Curate shared codebase knowledge and retrieval metadata | [Knowledge curator](knowledge-curator.shape.md) |
+| Evaluate, create, revise, deprecate, or retire reusable skills | [Skill curator](skill-curator.shape.md) |
 
 Choose a role from the assignment's required output, not from broad task names.
 Split work when an assignment would require materially different roles or

@@ -145,7 +145,7 @@ Keep this knowledge focused on verified codebase facts and evidence. Put
 repeatable procedures, decision rules, and validation workflows in skills;
 link each skill to the knowledge it depends on instead of copying fact catalogs
 into skill instructions. Apply
-[`knowledge-skill-boundary.harness.md`](knowledge-skill-boundary.harness.md)
+[`knowledge-skill-boundary.shape.md`](knowledge-skill-boundary.shape.md)
 when classifying or promoting initialization findings.
 
 Keep curated Markdown and schema-validated structured data distinct from
