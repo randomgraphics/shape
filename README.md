@@ -39,6 +39,14 @@ particular repository layout. The host repository owns its path mapping, local
 policies, initial knowledge, and skills, and documents that mapping in its own
 integration guide.
 
+## Repository-local skill storage
+
+For each host repository, the standard skill root is `agent/skills/` relative to that repository's root (`${SKILL_ROOT}`). Keep repository-specific reusable skills there, outside the SHAPE framework directory, with the host repository's version control and review process. Do not create or maintain repository-specific skills in user-global or runtime-global skill directories (such as `~/.codex/skills/`).
+
+SHAPE itself contains only repository-independent framework rules, orchestration guidance, and role prompts. It specifies how skills are stored, discovered, maintained, and validated but does not contain any host-specific skill implementation. Runtime-provided general-purpose skills may remain in their native locations and be used as dependencies; do not copy them into the host repository merely because a task uses them.
+
+Agents must discover relevant repository-local skills and consult them on demand. New or updated repository-specific skills must be written to the host's `agent/skills/`, with a human-readable entry point, applicability, procedure, validation criteria, and links to authoritative repository knowledge.
+
 ## Task contract
 
 Every dispatched agent task is a bounded assignment that should fit one

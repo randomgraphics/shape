@@ -35,6 +35,10 @@ The harness may store the same concept in both only when each copy serves a
 distinct purpose: the knowledge entry records verified repository behavior and
 provenance, while the skill gives a reusable procedure and links to that entry.
 
+## Repository ownership and storage
+
+The host repository owns its repository-specific skills under `agent/skills/` at the repository root (`${SKILL_ROOT}`). Use a directory per skill, with a readable `SKILL.md` entry point and supporting files as needed. Keep repository-specific skills out of SHAPE and out of user-global or runtime-global skill directories. SHAPE holds only repository-independent rules and prompts; general-purpose runtime skills remain in their native locations. Link to required general-purpose skills rather than duplicating them.
+
 ## Linking and context loading
 
 Skills should name the knowledge entries, source paths, or retrieval queries
