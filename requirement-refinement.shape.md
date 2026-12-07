@@ -83,6 +83,28 @@ appropriate) rather than silently pretending support. Continue unrelated
 paths. Track the TODO's resolution in the task graph; remove it when the
 capability is implemented or the requirement is explicitly dropped.
 
+## Evidence-driven decisions under uncertainty
+
+Before making a material choice, identify the missing context and what evidence
+would affect the decision. Start with current repository evidence and existing
+knowledge; when that is insufficient, research relevant primary documentation,
+mature implementations and comparable engineering practices. Check assumptions,
+version compatibility, limitations and relevance to the host project. Distinguish
+verified findings from inferences and unresolved questions; do not invent sources.
+
+Compare viable alternatives, including retaining the existing approach, against
+the agreed outcomes and constraints. If uncertainty remains, use a focused proof
+of concept, test or benchmark with a decision criterion. Record the sources,
+tradeoffs, result, confidence, decision and conditions for revisiting it in the
+versioned task record. Keep unsuccessful experiments and their lessons traceable.
+
+Time-box exploration according to risk, reversibility and expected information
+value. Do not delay useful reversible work in pursuit of exhaustive knowledge.
+When another attempt is unlikely to materially improve the outcome, stop that
+line of exploration and select the best supported next action. If new evidence
+contradicts the chosen design, revise or replace it rather than defending sunk
+costs. Escalate only according to the interaction policy below.
+
 ## Interaction policy
 
 For each unresolved item that passes the escalation threshold, provide the

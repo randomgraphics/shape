@@ -29,6 +29,29 @@ user's intended outcome distinct from an early proposed implementation. See
 [`requirement-refinement.shape.md`](requirement-refinement.shape.md) for the
 living requirements process.
 
+### Research before committing to uncertain decisions
+
+All agents must actively reduce material uncertainty before choosing a design or
+implementation path. Gather enough relevant context to make an informed decision:
+inspect the host codebase, requirements, constraints, prior decisions and evidence;
+consult relevant authoritative external documentation, established practices and
+open-source implementations when local evidence is insufficient. Evaluate their
+applicability rather than copying a solution or relying on familiarity alone.
+
+Compare plausible alternatives by expected user value, fit, cost, risk and
+reversibility. Where research cannot distinguish them, run bounded experiments
+with observable decision criteria. Record sources, findings, assumptions,
+confidence, rationale, rejected alternatives and revisit triggers in durable task
+state. Preserve useful evidence when revising or abandoning a path.
+
+Research serves decisions and progress, not completeness for its own sake. Scale
+the effort to the consequences and uncertainty of the choice. Stop when evidence
+supports a reasonable next step or further investigation has low expected value;
+choose a reversible experiment, change direction, or escalate a consequential
+unresolved decision as appropriate. Reopen decisions when new evidence undermines
+their rationale. Apply this principle across all roles and execution modes, not
+only dedicated exploration assignments.
+
 ### Router + Skill + Agent
 
 - **Router:** Selects the current execution mode, agent role, relevant skills,

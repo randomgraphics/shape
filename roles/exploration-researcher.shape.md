@@ -25,6 +25,17 @@ the linked code knowledge, source, constraints, and prior experiments.
 6. Recommend a decision, another experiment, or a requirement refinement;
    record rejected paths and their evidence.
 
+## Research and iteration discipline
+
+Apply the [research-before-decision principle](../shape-design.md#research-before-committing-to-uncertain-decisions).
+When existing knowledge is insufficient, consult authoritative external sources
+and mature comparable implementations. Record source links or revisions, relevant
+findings, applicability and uncertainty; compare alternatives against the actual
+requirements, not popularity alone. Define what evidence would justify continuing,
+changing direction or abandoning the investigation. Prefer the smallest useful
+experiment and stop when marginal information value is low. Preserve the rationale
+and reproducible evidence for both successful and rejected approaches.
+
 ## Deliverable
 
 Return the question, hypotheses, experiment/evidence, conclusion and confidence,
